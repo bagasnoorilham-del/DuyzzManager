@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/editor_live_preview"
+        android:title="@string/editor_live_preview" />
+    <item
+        android:id="@+id/editor_format_code"
+        android:title="@string/editor_format_code" />
+    <item
+        android:id="@+id/editor_check_syntax"
+        android:title="@string/editor_check_syntax" />
+    <item
+        android:id="@+id/editor_snippet_vault"
+        android:title="@string/editor_snippet_vault" />
+    <item
+        android:id="@+id/editor_minify_code"
+        android:title="@string/editor_minify_code" />
+    <item
+        android:id="@+id/editor_color_picker"
+        android:title="@string/editor_color_picker" />
+    <item
+        android:id="@+id/editor_diff_file"
+        android:title="@string/editor_diff_file" />
+    <item
+        android:id="@+id/editor_run_termux"
+        android:title="@string/editor_run_termux" />
+    <item
+        android:id="@+id/editor_goto_line"
+        android:title="@string/editor_goto_line" />
+    <item
+        android:id="@+id/editor_word_wrap"
+        android:checkable="true"
+        android:title="@string/editor_word_wrap" />
+    <item
+        android:id="@+id/editor_font_plus"
+        android:title="@string/editor_font_plus" />
+    <item
+        android:id="@+id/editor_font_minus"
+        android:title="@string/editor_font_minus" />
+</menu>

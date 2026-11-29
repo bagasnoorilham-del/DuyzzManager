@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/editor_bg"
+    android:orientation="vertical">
+
+    <!-- Editor Toolbar (52dp) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="@color/bg_surface"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp">
+
+        <ImageButton
+            android:id="@+id/btnEditorBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Back"
+            android:src="@drawable/ic_back" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp">
+
+            <TextView
+                android:id="@+id/tvEditorFileName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="middle"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvEditorMeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:text="UTF-8 • 0 lines"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <ImageButton android:id="@+id/btnEditorSave" android:layout_width="36dp" android:layout_height="36dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/action_save" android:src="@drawable/ic_save" />
+        <ImageButton android:id="@+id/btnEditorUndo" android:layout_width="36dp" android:layout_height="36dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Undo" android:src="@drawable/ic_undo" />
+        <ImageButton android:id="@+id/btnEditorRedo" android:layout_width="36dp" android:layout_height="36dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Redo" android:src="@drawable/ic_redo" />
+        <ImageButton android:id="@+id/btnEditorFind" android:layout_width="36dp" android:layout_height="36dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Find" android:src="@drawable/ic_search" />
+        <ImageButton android:id="@+id/btnEditorOverflow" android:layout_width="36dp" android:layout_height="36dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="More" android:src="@drawable/ic_more_vert" />
+    </LinearLayout>
+
+<!-- Find & Replace Panel -->
+    <LinearLayout
+        android:id="@+id/findReplaceBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_elevated"
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:visibility="gone">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+            <EditText android:id="@+id/etFindQuery" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:background="@drawable/bg_input_field" android:hint="Cari teks…" android:inputType="text" android:maxLines="1" android:paddingStart="8dp" android:paddingEnd="8dp" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary" android:textSize="12sp" />
+            <CheckBox android:id="@+id/cbCaseSensitive" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:buttonTint="@color/accent_primary" android:text="Aa" android:textColor="@color/text_primary" android:textSize="12sp" />
+            <Button android:id="@+id/btnFindPrev" style="@style/Widget.MaterialComponents.Button.TextButton" android:layout_width="40dp" android:layout_height="36dp" android:minWidth="0dp" android:text="Prev" android:textAllCaps="false" android:textColor="@color/accent_primary" android:textSize="11sp" />
+            <Button android:id="@+id/btnFindNext" style="@style/Widget.MaterialComponents.Button.TextButton" android:layout_width="40dp" android:layout_height="36dp" android:minWidth="0dp" android:text="Next" android:textAllCaps="false" android:textColor="@color/accent_primary" android:textSize="11sp" />
+            <ImageButton android:id="@+id/btnCloseFind" android:layout_width="32dp" android:layout_height="32dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Close" android:src="@drawable/ic_close" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <EditText android:id="@+id/etReplaceText" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:background="@drawable/bg_input_field" android:hint="Ganti dengan…" android:inputType="text" android:maxLines="1" android:paddingStart="8dp" android:paddingEnd="8dp" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary" android:textSize="12sp" />
+            <Button android:id="@+id/btnReplaceOne" style="@style/Widget.MaterialComponents.Button.TextButton" android:layout_width="wrap_content" android:layout_height="36dp" android:minWidth="0dp" android:text="Replace" android:textAllCaps="false" android:textColor="@color/text_primary" android:textSize="11sp" />
+            <Button android:id="@+id/btnReplaceAll" style="@style/Widget.MaterialComponents.Button.TextButton" android:layout_width="wrap_content" android:layout_height="36dp" android:minWidth="0dp" android:text="All" android:textAllCaps="false" android:textColor="@color/accent_primary" android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider_color" />
+
+    <io.github.rosemoe.sora.widget.CodeEditor
+        android:id="@+id/codeEditor"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider_color" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="@color/bg_surface"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/symbolBarContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp" />
+    </HorizontalScrollView>
+</LinearLayout>

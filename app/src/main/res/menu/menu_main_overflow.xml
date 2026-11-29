@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_hidden_files"
+        android:checkable="true"
+        android:title="@string/menu_hidden_files" />
+    <item
+        android:id="@+id/action_jump_path"
+        android:title="@string/menu_jump_path" />
+    <item
+        android:id="@+id/action_add_bookmark"
+        android:title="@string/menu_add_bookmark" />
+    <item
+        android:id="@+id/action_system_info"
+        android:title="@string/menu_system_info" />
+    <item
+        android:id="@+id/action_settings"
+        android:title="@string/menu_settings" />
+    <item
+        android:id="@+id/action_about"
+        android:title="@string/menu_about" />
+</menu>

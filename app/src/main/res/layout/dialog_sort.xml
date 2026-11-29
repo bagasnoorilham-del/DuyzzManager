@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/bg_surface"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <RadioGroup
+        android:id="@+id/rgSortOptions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton android:id="@+id/rbNameAsc" android:layout_width="match_parent" android:layout_height="wrap_content" android:buttonTint="@color/accent_primary" android:text="Nama A-Z" android:textColor="@color/text_primary" />
+        <RadioButton android:id="@+id/rbNameDesc" android:layout_width="match_parent" android:layout_height="wrap_content" android:buttonTint="@color/accent_primary" android:text="Nama Z-A" android:textColor="@color/text_primary" />
+        <RadioButton android:id="@+id/rbSizeAsc" android:layout_width="match_parent" android:layout_height="wrap_content" android:buttonTint="@color/accent_primary" android:text="Ukuran terkecil" android:textColor="@color/text_primary" />
+        <RadioButton android:id="@+id/rbSizeDesc" android:layout_width="match_parent" android:layout_height="wrap_content" android:buttonTint="@color/accent_primary" android:text="Ukuran terbesar" android:textColor="@color/text_primary" />
+        <RadioButton android:id="@+id/rbDateDesc" android:layout_width="match_parent" android:layout_height="wrap_content" android:buttonTint="@color/accent_primary" android:text="Terbaru" android:textColor="@color/text_primary" />
+        <RadioButton android:id="@+id/rbDateAsc" android:layout_width="match_parent" android:layout_height="wrap_content" android:buttonTint="@color/accent_primary" android:text="Terlama" android:textColor="@color/text_primary" />
+        <RadioButton android:id="@+id/rbExtension" android:layout_width="match_parent" android:layout_height="wrap_content" android:buttonTint="@color/accent_primary" android:text="Ekstensi / Tipe" android:textColor="@color/text_primary" />
+    </RadioGroup>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:background="@color/divider_color" />
+
+    <CheckBox
+        android:id="@+id/cbFoldersFirst"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:buttonTint="@color/accent_primary"
+        android:checked="true"
+        android:text="Folder selalu di atas"
+        android:textColor="@color/text_primary" />
+</LinearLayout>

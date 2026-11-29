@@ -1,0 +1,40 @@
+{
+  "latestVersionCode": 3,
+  "latestVersionName": "1.3.0",
+  "forceUpdate": false,
+  "blockedVersionCodes": [],
+  "updateTitle": "Update Duyzz Manager v1.3.0!",
+  "updateChangelog": "• Hidden Admin Panel 10 Fitur Real-Time\n• Auto-Format JSON & Snippet Vault\n• Kompres/Ekstrak ZIP & Live Web Preview",
+  "downloadUrl": "https://github.com/bagasnoorilham-del/DuyzzManager/releases/latest",
+  "maintenance": {
+    "active": false,
+    "title": "Server Sedang Pemeliharaan",
+    "message": "Duyzz Manager sedang dalam peningkatan sistem. Silakan coba beberapa saat lagi."
+  },
+  "runningText": {
+    "active": false,
+    "text": "Selamat datang di Duyzz Manager v1.3.0 • Cek update & script bot di @duyzz12",
+    "color": "#00F5D4"
+  },
+  "promoBanner": {
+    "active": false,
+    "title": "Duyzz Digital Hub",
+    "subtitle": "Script Bot, Panel & Layanan Digital",
+    "actionUrl": "https://t.me/duyzz12"
+  },
+  "featureFlags": {
+    "enableLivePreview": true,
+    "enableZipTools": true,
+    "enableSnippetVault": true,
+    "enableExternalOpen": true
+  },
+  "announcement": {
+    "id": "info_01",
+    "active": false,
+    "title": "Info dari Duyzz Developer",
+    "message": "Pesan pengumuman di sini",
+    "buttonText": "Buka Telegram",
+    "actionUrl": "https://t.me/duyzz12"
+  },
+  "remoteSnippets": []
+}

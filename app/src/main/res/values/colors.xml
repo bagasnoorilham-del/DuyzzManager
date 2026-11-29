@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#0B0F19</color>
+    <color name="bg_surface">#121826</color>
+    <color name="bg_elevated">#1A2235</color>
+    <color name="divider_color">#24304A</color>
+    <color name="accent_primary">#00F5D4</color>
+    <color name="accent_violet">#7B2CBF</color>
+    <color name="accent_cyan">#00F5D4</color>
+    <color name="accent_emerald">#10B981</color>
+    <color name="accent_pink">#EC4899</color>
+    <color name="folder_tint">#F59E0B</color>
+    <color name="archive_tint">#D97706</color>
+    <color name="code_tint">#00F5D4</color>
+    <color name="apk_tint">#34D399</color>
+    <color name="text_primary">#F2F5FA</color>
+    <color name="text_secondary">#8E9BB5</color>
+    <color name="danger_red">#EF4444</color>
+    <color name="warning_amber">#F59E0B</color>
+
+    <color name="editor_bg">#0B0F19</color>
+    <color name="editor_gutter">#101624</color>
+    <color name="editor_active_line">#182136</color>
+    <color name="pane_active_border">#00F5D4</color>
+    <color name="pane_inactive_border">#24304A</color>
+</resources>

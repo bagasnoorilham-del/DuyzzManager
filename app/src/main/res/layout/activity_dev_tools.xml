@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="@color/bg_surface"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="4dp"
+        android:paddingEnd="12dp">
+
+        <ImageButton android:id="@+id/btnDevBack" android:layout_width="40dp" android:layout_height="40dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Back" android:src="@drawable/ic_back" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:text="Dev Tools &amp; Toolkit" android:textColor="@color/text_primary" android:textSize="16sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/devTabLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_surface"
+        app:tabIndicatorColor="@color/accent_violet"
+        app:tabMode="scrollable"
+        app:tabSelectedTextColor="@color/text_primary"
+        app:tabTextColor="@color/text_secondary" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="14dp">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- TAB 0: REST API & Telegram Bot Control Center -->
+            <LinearLayout android:id="@+id/panelRestApi" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="REST API Client (GET / POST)" android:textColor="@color/accent_cyan" android:textSize="13sp" android:textStyle="bold" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <Spinner android:id="@+id/spHttpMethod" android:layout_width="96dp" android:layout_height="42dp" android:background="@drawable/bg_input_field" />
+                    <EditText android:id="@+id/etApiUrl" android:layout_width="0dp" android:layout_height="42dp" android:layout_marginStart="8dp" android:layout_weight="1" android:background="@drawable/bg_input_field" android:hint="https://api.example.com/v1" android:inputType="textUri" android:paddingStart="10dp" android:paddingEnd="10dp" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary" android:textSize="12sp" />
+                </LinearLayout>
+                <EditText android:id="@+id/etApiHeaders" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="8dp" android:background="@drawable/bg_input_field" android:gravity="top" android:hint="Headers (Key: Value per baris)" android:padding="8dp" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary" android:textSize="12sp" />
+                <EditText android:id="@+id/etApiBody" android:layout_width="match_parent" android:layout_height="76dp" android:layout_marginTop="8dp" android:background="@drawable/bg_input_field" android:gravity="top" android:hint="JSON Body (untuk POST)" android:padding="8dp" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary" android:textSize="12sp" />
+                <Button android:id="@+id/btnSendRest" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Kirim Request" android:textAllCaps="false" app:backgroundTint="@color/accent_primary" />
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="14dp" android:layout_marginBottom="14dp" android:background="@color/divider_color" />
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Telegram Bot Control Center" android:textColor="@color/accent_violet" android:textSize="13sp" android:textStyle="bold" />
+                <EditText android:id="@+id/etTgToken" android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginTop="8dp" android:background="@drawable/bg_input_field" android:hint="Bot Token (123456:ABC…)" android:paddingStart="10dp" android:paddingEnd="10dp" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary" android:textSize="12sp" />
+                <EditText android:id="@+id/etTgChatOrWebhook" android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginTop="6dp" android:background="@drawable/bg_input_field" android:hint="Chat ID (sendMessage) / Webhook URL (setWebhook)" android:paddingStart="10dp" android:paddingEnd="10dp" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary" android:textSize="12sp" />
+                <EditText android:id="@+id/etTgText" android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginTop="6dp" android:background="@drawable/bg_input_field" android:hint="Pesan (untuk sendMessage)" android:paddingStart="10dp" android:paddingEnd="10dp" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary" android:textSize="12sp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <Button android:id="@+id/btnTgGetMe" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginEnd="4dp" android:layout_weight="0.85" android:insetLeft="0dp" android:insetRight="0dp" android:maxLines="1" android:paddingStart="4dp" android:paddingEnd="4dp" android:text="getMe" android:textAllCaps="false" android:textSize="10sp" app:backgroundTint="@color/bg_elevated" />
+                    <Button android:id="@+id/btnTgWebhook" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginEnd="4dp" android:layout_weight="1.05" android:insetLeft="0dp" android:insetRight="0dp" android:maxLines="1" android:paddingStart="4dp" android:paddingEnd="4dp" android:text="setWebhook" android:textAllCaps="false" android:textSize="10sp" app:backgroundTint="@color/bg_elevated" />
+                    <Button android:id="@+id/btnTgSend" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1.15" android:insetLeft="0dp" android:insetRight="0dp" android:maxLines="1" android:paddingStart="4dp" android:paddingEnd="4dp" android:text="sendMessage" android:textAllCaps="false" android:textSize="10sp" app:backgroundTint="@color/accent_violet" />
+                </LinearLayout>
+
+                <TextView android:id="@+id/tvRestOutput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:background="@drawable/bg_input_field" android:fontFamily="monospace" android:minHeight="110dp" android:padding="10dp" android:text="Response akan tampil di sini…" android:textColor="@color/text_primary" android:textIsSelectable="true" android:textSize="11sp" />
+            </LinearLayout>
+
+            <!-- TAB 1: Network Toolkit -->
+            <LinearLayout android:id="@+id/panelNetwork" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Network Toolkit (Ping, Port Scan, IP)" android:textColor="@color/accent_cyan" android:textSize="13sp" android:textStyle="bold" />
+                <EditText android:id="@+id/etNetHost" android:layout_width="match_parent" android:layout_height="42dp" android:layout_marginTop="8dp" android:background="@drawable/bg_input_field" android:hint="Host / Domain / IP (misal: 1.1.1.1 atau google.com)" android:paddingStart="10dp" android:paddingEnd="10dp" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary" android:textSize="12sp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <Button android:id="@+id/btnNetPing" android:layout_width="0dp" android:layout_height="38dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:text="Ping" android:textAllCaps="false" android:textSize="11sp" app:backgroundTint="@color/accent_primary" />
+                    <Button android:id="@+id/btnNetPortScan" android:layout_width="0dp" android:layout_height="38dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:text="Scan Ports" android:textAllCaps="false" android:textSize="11sp" app:backgroundTint="@color/accent_cyan" />
+                    <Button android:id="@+id/btnNetIpInfo" android:layout_width="0dp" android:layout_height="38dp" android:layout_weight="1" android:text="Cek IP" android:textAllCaps="false" android:textSize="11sp" app:backgroundTint="@color/accent_emerald" />
+                </LinearLayout>
+                <TextView android:id="@+id/tvNetOutput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:background="@drawable/bg_input_field" android:fontFamily="monospace" android:minHeight="160dp" android:padding="10dp" android:text="Hasil network toolkit…" android:textColor="@color/text_primary" android:textIsSelectable="true" android:textSize="11sp" />
+            </LinearLayout>
+
+            <!-- TAB 2: SQLite Database Viewer -->
+            <LinearLayout android:id="@+id/panelSqlite" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SQLite Database Viewer (.db / .sqlite)" android:textColor="@color/code_tint" android:textSize="13sp" android:textStyle="bold" />
+                <EditText android:id="@+id/etSqlitePath" android:layout_width="match_parent" android:layout_height="42dp" android:layout_marginTop="8dp" android:background="@drawable/bg_input_field" android:hint="/sdcard/path/to/database.db" android:paddingStart="10dp" android:paddingEnd="10dp" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary" android:textSize="12sp" />
+                <Button android:id="@+id/btnOpenSqlite" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Buka Database &amp; Daftar Tabel" android:textAllCaps="false" app:backgroundTint="@color/accent_primary" />
+                <LinearLayout android:id="@+id/sqliteTablesContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical" />
+                <TextView android:id="@+id/tvSqliteOutput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_input_field" android:fontFamily="monospace" android:minHeight="140dp" android:padding="10dp" android:text="Pilih file .db atau ketuk dari File Manager." android:textColor="@color/text_primary" android:textIsSelectable="true" android:textSize="11sp" />
+            </LinearLayout>
+
+            <!-- TAB 3: Crypto, QR & Encoder Tools -->
+            <LinearLayout android:id="@+id/panelCrypto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Crypto, Encoder, Regex &amp; QR Generator" android:textColor="@color/accent_pink" android:textSize="13sp" android:textStyle="bold" />
+                <EditText android:id="@+id/etCryptoInput" android:layout_width="match_parent" android:layout_height="76dp" android:layout_marginTop="8dp" android:background="@drawable/bg_input_field" android:gravity="top" android:hint="Masukkan teks / Base64 / JWT / teks target Regex…" android:padding="8dp" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary" android:textSize="12sp" />
+                <EditText android:id="@+id/etCryptoKeyOrRegex" android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginTop="6dp" android:background="@drawable/bg_input_field" android:hint="Password AES-256 atau pola Regex" android:paddingStart="10dp" android:paddingEnd="10dp" android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary" android:textSize="12sp" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <Button android:id="@+id/btnB64Enc" android:layout_width="0dp" android:layout_height="36dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:text="B64 Enc" android:textAllCaps="false" android:textSize="10sp" app:backgroundTint="@color/bg_elevated" />
+                    <Button android:id="@+id/btnB64Dec" android:layout_width="0dp" android:layout_height="36dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:text="B64 Dec" android:textAllCaps="false" android:textSize="10sp" app:backgroundTint="@color/bg_elevated" />
+                    <Button android:id="@+id/btnUrlEnc" android:layout_width="0dp" android:layout_height="36dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:text="URL Enc" android:textAllCaps="false" android:textSize="10sp" app:backgroundTint="@color/bg_elevated" />
+                    <Button android:id="@+id/btnUrlDec" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:text="URL Dec" android:textAllCaps="false" android:textSize="10sp" app:backgroundTint="@color/bg_elevated" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:orientation="horizontal">
+                    <Button android:id="@+id/btnJwtDec" android:layout_width="0dp" android:layout_height="36dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:text="JWT Dec" android:textAllCaps="false" android:textSize="10sp" app:backgroundTint="@color/bg_elevated" />
+                    <Button android:id="@+id/btnRegexTest" android:layout_width="0dp" android:layout_height="36dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:text="Regex" android:textAllCaps="false" android:textSize="10sp" app:backgroundTint="@color/bg_elevated" />
+                    <Button android:id="@+id/btnHashes" android:layout_width="0dp" android:layout_height="36dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:text="Hash All" android:textAllCaps="false" android:textSize="10sp" app:backgroundTint="@color/bg_elevated" />
+                    <Button android:id="@+id/btnQrGen" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:text="QR Code" android:textAllCaps="false" android:textSize="10sp" app:backgroundTint="@color/accent_pink" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:orientation="horizontal">
+                    <Button android:id="@+id/btnAesEnc" android:layout_width="0dp" android:layout_height="36dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:text="AES-256 Encrypt" android:textAllCaps="false" android:textSize="11sp" app:backgroundTint="@color/accent_violet" />
+                    <Button android:id="@+id/btnAesDec" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:text="AES-256 Decrypt" android:textAllCaps="false" android:textSize="11sp" app:backgroundTint="@color/accent_cyan" />
+                </LinearLayout>
+
+                <TextView android:id="@+id/tvCryptoOutput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_input_field" android:fontFamily="monospace" android:minHeight="100dp" android:padding="10dp" android:text="Output…" android:textColor="@color/text_primary" android:textIsSelectable="true" android:textSize="11sp" />
+
+                <ImageView android:id="@+id/ivQrPreview" android:layout_width="200dp" android:layout_height="200dp" android:layout_gravity="center_horizontal" android:layout_marginTop="12dp" android:contentDescription="QR Preview" android:visibility="gone" />
+                <Button android:id="@+id/btnSaveQr" android:layout_width="wrap_content" android:layout_height="38dp" android:layout_gravity="center_horizontal" android:layout_marginTop="6dp" android:text="Simpan QR ke Galeri" android:textAllCaps="false" android:visibility="gone" app:backgroundTint="@color/accent_emerald" />
+            </LinearLayout>
+        </FrameLayout>
+    </ScrollView>
+</LinearLayout>

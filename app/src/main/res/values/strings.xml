@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Duyzz Manager</string>
+    <string name="app_version_display">Duyzz Manager v1.3.0</string>
+    <string name="app_description">All-in-One File Manager, Archive Extractor, Smart Code Editor &amp; Dev Toolkit.</string>
+    <string name="app_developer">Developed by Duyzz Developer (@duyzz12 / @duyzzxedit)</string>
+    <string name="app_telegram">Telegram @duyzz12</string>
+    <string name="telegram_url">https://t.me/duyzz12</string>
+    <string name="github_url">https://github.com/bagasnoorilham-del</string>
+    <string name="open_telegram">Buka Telegram</string>
+    <string name="open_github">Buka GitHub</string>
+
+    <string name="search_hint">Cari file atau folder…</string>
+    <string name="recursive_search">Rekursif</string>
+    <string name="permission_title">Izin Akses Penyimpanan Diperlukan</string>
+    <string name="permission_desc">Duyzz Manager memerlukan izin akses seluruh file untuk mengelola folder, mengekstrak arsip, dan mengedit file kode di perangkat Anda.</string>
+    <string name="grant_permission">Berikan Izin Akses File</string>
+
+    <string name="menu_hidden_files">Tampilkan File Tersembunyi</string>
+    <string name="menu_jump_path">Lompat ke Path</string>
+    <string name="menu_system_info">Terminal / Info Sistem</string>
+    <string name="menu_settings">Pengaturan</string>
+    <string name="menu_about">Tentang Duyzz Manager</string>
+
+    <string name="action_copy">Copy</string>
+    <string name="action_cut">Cut</string>
+    <string name="action_compress">Compress</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_more">More</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_ok">OK</string>
+    <string name="action_save">Simpan</string>
+
+    <string name="menu_properties">Properties</string>
+    <string name="menu_share">Share</string>
+    <string name="menu_md5">Calculate MD5</string>
+    <string name="menu_sha256">Calculate SHA-256</string>
+    <string name="menu_batch_rename">Batch Rename</string>
+    <string name="menu_diff_compare">Bandingkan 2 File (Diff)</string>
+    <string name="menu_run_termux">Run in Termux</string>
+    <string name="menu_lock_folder">Kunci / Buka Kunci Folder</string>
+    <string name="menu_add_bookmark">Tambah ke Bookmarks</string>
+
+    <string name="new_folder">Buat Folder Baru</string>
+    <string name="new_file">Buat File Baru</string>
+    <string name="new_project">New Project (Scaffolder)</string>
+    <string name="extract_here">Extract Here</string>
+    <string name="view_archive_contents">Lihat Isi Arsip</string>
+
+    <string name="editor_goto_line">Go to Line</string>
+    <string name="editor_word_wrap">Word Wrap</string>
+    <string name="editor_font_plus">Font Size +</string>
+    <string name="editor_font_minus">Font Size -</string>
+    <string name="editor_format_code">Format / Rapikan</string>
+    <string name="editor_check_syntax">Cek Error Syntax (JSON/JS)</string>
+    <string name="editor_snippet_vault">Snippet &amp; Template Vault</string>
+    <string name="editor_minify_code">Minify JSON / JS</string>
+    <string name="editor_live_preview">Live Preview (HTML / MD)</string>
+    <string name="editor_color_picker">Hex Color Picker</string>
+    <string name="editor_diff_file">Compare / Diff File</string>
+    <string name="editor_run_termux">Run in Termux</string>
+    <string name="unsaved_changes_title">Simpan perubahan sebelum keluar?</string>
+    <string name="save_and_exit">Simpan &amp; Keluar</string>
+    <string name="discard_changes">Buang Perubahan</string>
+
+    <string name="empty_folder">Folder kosong</string>
+    <string name="no_search_results">Tidak ada file yang cocok</string>
+</resources>

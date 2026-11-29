@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary"
+    android:orientation="vertical">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="52dp" android:background="@color/bg_surface" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="4dp" android:paddingEnd="12dp">
+        <ImageButton android:id="@+id/btnSettingsBack" android:layout_width="40dp" android:layout_height="40dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Back" android:src="@drawable/ic_back" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:text="@string/menu_settings" android:textColor="@color/text_primary" android:textSize="16sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:padding="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TAMPILAN &amp; AKSEN NEON" android:textColor="@color/accent_violet" android:textSize="11sp" android:textStyle="bold" />
+
+            <RadioGroup android:id="@+id/rgAccentTheme" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp">
+                <RadioButton android:id="@+id/rbAccentViolet" android:layout_width="match_parent" android:layout_height="wrap_content" android:buttonTint="@color/accent_violet" android:text="Neon Violet (#A855F7)" android:textColor="@color/text_primary" />
+                <RadioButton android:id="@+id/rbAccentCyan" android:layout_width="match_parent" android:layout_height="wrap_content" android:buttonTint="@color/accent_cyan" android:text="Neon Cyan (#06B6D4)" android:textColor="@color/text_primary" />
+                <RadioButton android:id="@+id/rbAccentEmerald" android:layout_width="match_parent" android:layout_height="wrap_content" android:buttonTint="@color/accent_emerald" android:text="Emerald Green (#10B981)" android:textColor="@color/text_primary" />
+                <RadioButton android:id="@+id/rbAccentPink" android:layout_width="match_parent" android:layout_height="wrap_content" android:buttonTint="@color/accent_pink" android:text="Neon Pink (#EC4899)" android:textColor="@color/text_primary" />
+            </RadioGroup>
+
+            <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/swGridMode" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Mode Tampilan Grid (Nonaktif = List)" android:textColor="@color/text_primary" />
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="12dp" android:layout_marginBottom="12dp" android:background="@color/divider_color" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FILE MANAGER &amp; KEAMANAN" android:textColor="@color/accent_cyan" android:textSize="11sp" android:textStyle="bold" />
+            <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/swShowHidden" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Tampilkan File Tersembunyi (.hidden)" android:textColor="@color/text_primary" />
+            <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/swConfirmDelete" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Konfirmasi Hapus Permanen" android:textColor="@color/text_primary" />
+            <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/swFoldersFirst" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Folder Selalu di Atas" android:textColor="@color/text_primary" />
+            <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/swAppLock" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Aktifkan App Lock (PIN / Biometrik)" android:textColor="@color/text_primary" />
+            <Button android:id="@+id/btnSetPin" android:layout_width="wrap_content" android:layout_height="38dp" android:layout_marginTop="4dp" android:text="Atur / Ubah PIN Keamanan" android:textAllCaps="false" android:textSize="12sp" app:backgroundTint="@color/bg_elevated" />
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="12dp" android:layout_marginBottom="12dp" android:background="@color/divider_color" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="EDITOR &amp; TERMINAL" android:textColor="@color/accent_emerald" android:textSize="11sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvFontSizeLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Ukuran Font Editor: 14sp" android:textColor="@color/text_primary" android:textSize="13sp" />
+            <SeekBar android:id="@+id/sbFontSize" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="14" />
+            <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/swWordWrap" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Word Wrap" android:textColor="@color/text_primary" />
+            <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/swLineNumbers" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tampilkan Nomor Baris (Line Numbers)" android:textColor="@color/text_primary" />
+            <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/swAutoComplete" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Smart Code Autocomplete" android:textColor="@color/text_primary" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Ukuran Indentasi Tab" android:textColor="@color/text_secondary" android:textSize="12sp" />
+            <RadioGroup android:id="@+id/rgTabSize" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <RadioButton android:id="@+id/rbTab2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16dp" android:text="2 Spasi" android:textColor="@color/text_primary" />
+                <RadioButton android:id="@+id/rbTab4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4 Spasi" android:textColor="@color/text_primary" />
+            </RadioGroup>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
